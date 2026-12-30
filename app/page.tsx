@@ -38,7 +38,7 @@ export default function Home() {
         <div className="relative z-10 text-center text-white px-6">
           <h1 className="text-5xl md:text-7xl font-light tracking-tight mb-4">Luxe Mug</h1>
           <p className="text-xl md:text-2xl font-light max-w-2xl mx-auto">Elegant ceramic with a refined gold rim. Crafted for your daily ritual.</p>
-          <p className="mt-6 text-3xl font-medium">£25</p>
+          <p className="mt-6 text-3xl font-medium">£530</p>
           <button
             onClick={handleBuy}
             disabled={loading}
@@ -76,7 +76,7 @@ export default function Home() {
             disabled={loading}
             className="mt-10 bg-black text-white px-10 py-4 text-lg font-medium rounded-full hover:bg-neutral-800 transition disabled:opacity-50"
           >
-            {loading ? 'Processing...' : 'Purchase for £25'}
+            {loading ? 'Processing...' : 'Purchase for £530'}
           </button>
         </div>
       </section>
