@@ -18,7 +18,7 @@ export async function POST() {
               description: 'Premium ceramic mug with gold rim',
               images: ['https://images.unsplash.com/photo-1606514731054-0fa79cdfc93b?auto=format&fit=crop&w=600&q=80'],
             },
-            unit_amount: 2500, // £25.00
+            unit_amount: 53000, // £530.00
           },
           quantity: 1,
         },
